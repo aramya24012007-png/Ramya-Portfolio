@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramya A · Frontend Developer</title>
+  <meta name="description" content="Ramya A — Frontend Developer portfolio. HTML, CSS, JavaScript projects, skills, and contact.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-tag">
+      <span class="pl-bracket">&lt;</span>
+      <span class="pl-text">RA</span>
+      <span class="pl-bracket">/&gt;</span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- ===== Background blobs (fixed, ambient) ===== -->
+  <div class="blob-field" aria-hidden="true">
+    <div class="blob blob--one"></div>
+    <div class="blob blob--two"></div>
+    <div class="blob blob--three"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Ramya A — home">
+        <span class="logo-mark">&lt;RA/&gt;</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link active" data-nav>Home</a>
+        <a href="#about" class="nav__link" data-nav>About</a>
+        <a href="#skills" class="nav__link" data-nav>Skills</a>
+        <a href="#projects" class="nav__link" data-nav>Projects</a>
+        <a href="#resume" class="nav__link" data-nav>Resume</a>
+        <a href="#contact" class="nav__link" data-nav>Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+          <i class="fa-solid fa-moon" id="themeIconMoon"></i>
+          <i class="fa-solid fa-sun" id="themeIconSun"></i>
+        </button>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Available for internships &amp; junior roles</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="grad-text">Ramya A</span>
+          </h1>
+          <h2 class="hero__role">
+            <span class="type-target" id="typeTarget"></span><span class="type-cursor">|</span>
+          </h2>
+          <p class="hero__bio">
+            I am a Computer Science Engineering student passionate about Frontend Web
+            Development. I enjoy building responsive and user-friendly websites using
+            HTML, CSS, and JavaScript — and I'm eager to learn new technologies as I begin
+            my career as a Frontend Developer.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <i class="fa-solid fa-diagram-project"></i> View Projects
+            </a>
+            <a href="https://drive.google.com/file/d/1fsmGEyYSCsMNkfEFAQGG0NR2PdKqk597/view?usp=sharing" target="_blank" rel="noopener" class="btn btn--ghost">
+              <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn--text">
+              Contact Me <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="hero__social">
+            <a href="https://github.com/aramya24012007-png" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ramya-a-4a5096358" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:aramya24012007@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="avatar-ring">
+            <div class="avatar">RA</div>
+            <span class="ring-badge ring-badge--1"><i class="fa-brands fa-html5"></i></span>
+            <span class="ring-badge ring-badge--2"><i class="fa-brands fa-css3-alt"></i></span>
+            <span class="ring-badge ring-badge--3"><i class="fa-brands fa-js"></i></span>
+            <span class="ring-badge ring-badge--4"><i class="fa-brands fa-git-alt"></i></span>
+          </div>
+
+          <div class="code-card">
+            <div class="code-card__bar">
+              <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+              <span class="code-card__name">hero.html</span>
+            </div>
+            <pre class="code-card__body"><code><span class="tk-tag">&lt;section</span> <span class="tk-attr">id</span>=<span class="tk-str">"hero"</span><span class="tk-tag">&gt;</span>
+  <span class="tk-tag">&lt;h1&gt;</span>Ramya A<span class="tk-tag">&lt;/h1&gt;</span>
+  <span class="tk-tag">&lt;p&gt;</span>Frontend Developer<span class="tk-tag">&lt;/p&gt;</span>
+  <span class="tk-tag">&lt;button&gt;</span>Hire Me<span class="tk-tag">&lt;/button&gt;</span>
+<span class="tk-tag">&lt;/section&gt;</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="section-head" data-reveal>
+        <p class="section-tag">About Me</p>
+        <h2 class="section-title">A student building her way into <span class="grad-text">frontend engineering</span></h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__card glass" data-reveal>
+          <p class="about__text">
+            I'm a Computer Science Engineering student based in Tamil Nadu, India, with a genuine
+            love for turning ideas into clean, responsive interfaces. My toolkit centers on HTML, CSS,
+            and JavaScript, and I like building things end-to-end — from layout and interaction down
+            to form validation and small UX details that make a site feel considered.
+          </p>
+          <p class="about__text">
+            I'm currently focused on sharpening my fundamentals, exploring modern web practices, and
+            preparing for my first role as a Frontend Developer — where I can keep learning while
+            contributing to real, user-facing products.
+          </p>
+
+          <div class="about__objective">
+            <i class="fa-solid fa-bullseye"></i>
+            <div>
+              <h3>Career Objective</h3>
+              <p>Seeking a Frontend Developer opportunity where I can apply my web development
+                skills, learn modern technologies, and contribute to building high-quality,
+                user-friendly web applications while growing professionally.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__stats" data-reveal>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>CSE Student</h3>
+            <p>Computer Science &amp; Engineering</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-code-branch"></i>
+            <h3>2+ Projects</h3>
+            <p>Built with HTML, CSS &amp; JS</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Tamil Nadu</h3>
+            <p>India</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Always Learning</h3>
+            <p>New tools &amp; technologies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+      <div class="section-head" data-reveal>
+        <p class="section-tag">Skills</p>
+        <h2 class="section-title">Tools in my <span class="grad-text">stack</span></h2>
+      </div>
+
+      <div class="skills__grid" data-reveal>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-html5"></i>
+            <span class="skill-tag">&lt;HTML5/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="92"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-css3-alt"></i>
+            <span class="skill-tag">&lt;CSS3/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="88"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-js"></i>
+            <span class="skill-tag">&lt;JavaScript/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="80"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-python"></i>
+            <span class="skill-tag">&lt;Python/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="65"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-java"></i>
+            <span class="skill-tag">&lt;Core Java/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="55"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-brands fa-git-alt"></i>
+            <span class="skill-tag">&lt;Git &amp; GitHub/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="75"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <span class="skill-tag">&lt;Responsive Design/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="85"></span></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <i class="fa-solid fa-code"></i>
+            <span class="skill-tag">&lt;VS Code/&gt;</span>
+          </div>
+          <div class="skill-bar"><span class="skill-bar__fill" data-level="90"></span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <div class="section-head" data-reveal>
+        <p class="section-tag">Projects</p>
+        <h2 class="section-title">Things I've <span class="grad-text">built</span></h2>
+      </div>
+
+      <div class="projects__grid">
+
+        <article class="project-card glass" data-reveal>
+          <div class="project-card__glow"></div>
+          <div class="project-card__head">
+            <i class="fa-solid fa-paw"></i>
+            <span class="project-card__index">01</span>
+          </div>
+          <h3>Pet Paw Care</h3>
+          <p>A responsive pet care website where users can explore pet food, medicines, toys and
+            accessories, read pet care tips, and book appointments — with a modern UI and
+            validated contact form.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="https://github.com/aramya24012007-png/PetCare-Task1" target="_blank" rel="noopener" class="btn btn--small">
+            <i class="fa-brands fa-github"></i> View on GitHub
+          </a>
+        </article>
+
+        <article class="project-card glass" data-reveal>
+          <div class="project-card__glow"></div>
+          <div class="project-card__head">
+            <i class="fa-solid fa-flask"></i>
+            <span class="project-card__index">02</span>
+          </div>
+          <h3>Lab Registration System</h3>
+          <p>A responsive web application that lets students register for laboratory sessions
+            through a simple, user-friendly interface with client-side form validation.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="https://github.com/aramya24012007-png" target="_blank" rel="noopener" class="btn btn--small">
+            <i class="fa-brands fa-github"></i> View on GitHub
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== RESUME ===== -->
+    <section class="resume" id="resume">
+      <div class="resume__card glass" data-reveal>
+        <div class="resume__text">
+          <p class="section-tag">Resume</p>
+          <h2 class="section-title">Want the <span class="grad-text">full picture?</span></h2>
+          <p class="resume__desc">Download my resume for a complete summary of my education,
+            skills, and projects.</p>
+        </div>
+        <a href="https://drive.google.com/file/d/1fsmGEyYSCsMNkfEFAQGG0NR2PdKqk597/view?usp=sharing" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="section-head" data-reveal>
+        <p class="section-tag">Contact</p>
+        <h2 class="section-title">Let's <span class="grad-text">build something</span> together</h2>
+      </div>
+
+      <div class="contact__grid" data-reveal>
+        <a class="contact-card glass" href="mailto:aramya24012007@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email</h3>
+          <p>aramya24012007@gmail.com</p>
+        </a>
+        <a class="contact-card glass" href="https://github.com/aramya24012007-png" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i>
+          <h3>GitHub</h3>
+          <p>aramya24012007-png</p>
+        </a>
+        <a class="contact-card glass" href="https://www.linkedin.com/in/ramya-a-4a5096358" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <h3>LinkedIn</h3>
+          <p>ramya-a-4a5096358</p>
+        </a>
+        <div class="contact-card glass contact-card--static">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Location</h3>
+          <p>Tamil Nadu, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#home" class="footer__logo">&lt;RA/&gt;</a>
+      <p class="footer__tag">Frontend Developer · Tamil Nadu, India</p>
+      <div class="footer__social">
+        <a href="https://github.com/aramya24012007-png" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ramya-a-4a5096358" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:aramya24012007@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> Ramya A. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to top ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
